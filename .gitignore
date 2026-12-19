@@ -1,0 +1,14 @@
+.venv/
+data/
+results/tbi_cache/
+results/cram_cache/
+results/*.json
+__pycache__/
+*.pyc
+.DS_Store
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
