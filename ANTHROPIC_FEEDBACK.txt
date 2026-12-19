@@ -1,0 +1,30 @@
+=== TEXT TO PASTE INTO "SEND FEEDBACK" ON https://conjectures.claude.com/genome-gazing/152 ===
+(Also ready to email to claude-conjectures@anthropic.com once your preprint/Zenodo DOI is live!)
+
+Subject: Zero-circularity reproduction, multi-cohort hotspot replication, and 1000G 30x CRAM audit of Conjecture #152
+
+Author: Kamen Petrov Levi (Independent Researcher)
+ORCID: https://orcid.org/0009-0003-1626-5919
+Email: kamenlevi@gmail.com
+Preprint / Code DOI: [INSERT YOUR BIORXIV OR ZENODO DOI + GITHUB URL HERE]
+
+Summary of independent computational audit of Conjecture #152:
+
+I conducted an independent audit targeting all four unresolved limitations listed on the Conjecture #152 page, distinguishing reproduction of the original Icelandic cohort from independent non-Icelandic replication and clearly identifying what remains unproven:
+
+1. Zero-circularity reproduction in Palsson et al. 2025 + gnomAD v4.1.1 (reproduction / robustness audit):
+   Streaming gnomAD v4.1.1 genome site VCFs via Tabix over ±500 bp strictly excluding the query variant itself reproduces all 818 autosomal 3–4-bp dup_unrepeated calls and yields 90.0% maternal origin in >=10/kb hotspots (36M vs. 4P, OR = 21.28, two-sided Fisher p = 1.12e-13 vs. 29.7% in 0–4/kb; moderate 5–9/kb: 15M vs. 14P, OR = 2.53, p = 0.021), 94.4% in strictly novel variants absent from gnomAD (17M vs. 1P, p = 3.84e-8), and 87.5% in >80%-phased children (14M vs. 2P, p = 4.71e-6). Rare 1-kb SNVs are flat (1.04x), while rare 5-bp insertions co-enrich (14.4x Iceland; 21.6x SSC).
+
+2. Refutation of regional multi-indel confounding & intra-gene 5'->3' polarity (zero gnomAD input):
+   Across matched-length GENCODE v44 gene quintiles (132–192 kb median length), Icelandic maternal share is flat across the 5' 60% (18.2–22.2%) before surging to 64.3% in the 3' quintile and 71.4% (20M vs. 8P, two-sided Fisher p = 1.89e-4 vs. >10 kb) within ±10 kb of convergent 3' ends. Negative controls at the same loci show zero elevation (SNVs 19.2%, 1–4-bp deletions 12.6–27.4% and flat 30–34% across gene quintiles, 2-bp dups 21.6%->22.2%, non-dup 3–4-bp insertions 0/3).
+
+3. Resolution of gene-length confounding via multiplicative Long-Gene x Oocyte-Transcription interaction:
+   Integrating purified human oocyte scRNA-seq (GSE107746, 80 oocytes) and GTEx v8 across 2,287 convergent pairs reveals that short/medium active pairs (OR = 1.35, 0.97) and long silent pairs (1.6%) show no hotspot excess, whereas long high-oocyte convergent pairs surge to 10.6% (OR = 7.25, p = 3.28e-7). Crucially, this interaction replicates independently in 100% non-Icelandic cohorts alone (OR = 5.99, p = 6.5e-4), while Testis (OR = 1.49, p = 0.34), Liver, Brain, and somatic ENCODE RAD21/CTCF and MCF7 TOP2B peaks show null effects.
+
+4. Independent multi-cohort replication of genomic hotspots & 1000 Genomes 30x CRAM raw-read audit:
+   Across 1,186 deduplicated non-Icelandic 3–4-bp duplications spanning three independent WGS cohorts in denovo-db v.1.8 (deduplicated SSC combining An 2018 & Turner 2017 [70/149 shared], MSSNG, and 1000 Genomes 602 trios), convergent 3'-end enrichment replicates at 2.60x (two-sided binomial p = 9.42e-12; SSC 2.65x, MSSNG 2.69x, 1000G 2.32x; non-dup controls 0.56–1.30x). Direct gnomAD v4.1.1 hotspot enrichment replicates in SSC An 2018 (7.2%, 24/334, p = 3.45e-20) and 1000 Genomes (6.6% non-IG, 13/196, p = 3.52e-11, vs. 0/150 flanks), with 14 cross-continent collisions (<=5 kb) including a triple collision at MFSD4B/REV3L. Direct AWS S3 30x CRAM auditing of 64 1000 Genomes trios validates 10/10 convergent-3'-end and 11/13 non-IG autosomal >=10/kb hotspots as true DNMs (0/24 in segdups/blacklist) and flags 3 LCL immunoglobulin-locus (IGK/IGH) somatic artifacts to mask in LCL cohorts. (Note: raw reads were audited in 1000 Genomes, not controlled-access Icelandic BAMs.)
+
+5. What remains open (parent-of-origin replication outside Iceland & exploratory checks):
+   Independent replication of the maternal bias outside Iceland remains statistically underpowered across all public phased datasets: in 1000 Genomes 30x CRAMs (including ±2.5 kb multi-hop phasing), 2/2 phaseable >=10/kb hotspots phased maternal (HG00691 in WWOX; NA19983 at RHBDD1/COL4A4; binomial p = 0.09 vs. 30% null) plus NA19202 at a convergent 3' end, while 2 moderate hotspots (g=5,9) phased paternal; in Utah CEPH (Sasani 2019, n=29), 2/29 (6.9%) fell in >=10/kb hotspots but both were unphased G3 children (1/4 moderate phased paternal); in CEPH 1463 long-read (Porubsky 2025, n=6, 4 overlapping Sasani), 0/6 fell in hotspots and 3/3 phased background calls were paternal. Exploratory Icelandic maternal-age shifts are nominal (two-sided Mann-Whitney p = 0.031 in hotspots, p = 0.012 at convergent 3' ends), and 0/36 maternal hotspot duplications overlapped same-proband oNCOs (vs. 0.24% maternal SNV baseline, Fisher p = 1.0). Thus, hotspot biology and oocyte-transcription specificity are strongly replicated, while decisive out-of-Iceland proof of maternal bias awaits larger phased long-read trio cohorts.
+
+All scripts, tables (Tables S1–S4), and the full preprint PDF are openly available at [INSERT LINK].
