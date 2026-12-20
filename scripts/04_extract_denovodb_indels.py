@@ -8,7 +8,7 @@ import os, gzip, json, time, requests
 import pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 DDB = f"{BASE}/data/denovodb_v18/v.1.8_files"
 OUT = f"{BASE}/results/denovodb_independent_ins34.tsv"
 

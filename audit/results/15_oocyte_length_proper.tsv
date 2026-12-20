@@ -1,0 +1,47 @@
+analysis	outcome	term	estimate	p	note
+A_stratum	Iceland only (discovery)	tertile_S	6.039735099337748	0.16354527261575247	4/306 vs 1/457
+A_stratum	Iceland only (discovery)	tertile_M	0.973753280839895	1.0	5/386 vs 5/376
+A_stratum	Iceland only (discovery)	tertile_L	9.783529411764706	6.139295376343163e-05	27/452 vs 2/310
+A_interaction_LRT_2df	Iceland only (discovery)	tertile x ooc_hi		0.03663533644182387	
+A_stratum	Non-Icelandic only (replication)	tertile_S	0.8268733850129198	0.7911658572666874	5/306 vs 9/457
+A_stratum	Non-Icelandic only (replication)	tertile_M	0.9738219895287958	1.0	4/386 vs 4/376
+A_stratum	Non-Icelandic only (replication)	tertile_L	5.991412958626073	0.0006501775239978863	25/452 vs 3/310
+A_interaction_LRT_2df	Non-Icelandic only (replication)	tertile x ooc_hi		0.020630147368000507	
+A_stratum	Pooled (original analysis)	tertile_S	1.3545454545454545	0.6364972904021312	9/306 vs 10/457
+A_stratum	Pooled (original analysis)	tertile_M	0.9734748010610079	1.0	9/386 vs 9/376
+A_stratum	Pooled (original analysis)	tertile_L	7.247524752475248	3.282368892434296e-07	48/452 vs 5/310
+A_interaction_LRT_2df	Pooled (original analysis)	tertile x ooc_hi		0.0024344050354222747	
+B_additive	Iceland only (discovery)	ooc_z	1.396436414906834	0.013914854363112104	OR per SD, adj length
+B_additive	Iceland only (discovery)	len_z	2.5598327722961867	4.112459238476594e-08	OR per SD, adj oocyte
+B_interaction_LRT	Iceland only (discovery)	ooc_z:len_z	-0.15858477195480553	0.2530134595931707	beta
+B_additive	Non-Icelandic only (replication)	ooc_z	1.236981184799126	0.10297660387424604	OR per SD, adj length
+B_additive	Non-Icelandic only (replication)	len_z	1.5844232344066902	0.002150588140066015	OR per SD, adj oocyte
+B_interaction_LRT	Non-Icelandic only (replication)	ooc_z:len_z	0.0806968679859795	0.5419409591356446	beta
+B_additive	Pooled (original analysis)	ooc_z	1.314315402453929	0.005140237902845569	OR per SD, adj length
+B_additive	Pooled (original analysis)	len_z	1.896620809288549	3.716408559751604e-08	OR per SD, adj oocyte
+B_interaction_LRT	Pooled (original analysis)	ooc_z:len_z	-0.022545998919534894	0.8215316582315741	beta
+C_adjusted	Iceland only (discovery)	ooc_z | len_z + breadth_z	1.3472775763016793	0.046980596266138826	
+C_adjusted	Iceland only (discovery)	ooc_z | len_z + gtex_median_z	1.340421472120299	0.055025927991596196	
+C_metric	Iceland only (discovery)	ooc_meanpair_z | len_z	1.4290198729585073	0.019168834751935242	
+C_adjusted	Non-Icelandic only (replication)	ooc_z | len_z + breadth_z	1.193396658449818	0.22264397303024352	
+C_adjusted	Non-Icelandic only (replication)	ooc_z | len_z + gtex_median_z	1.2597842222485554	0.11280590698029794	
+C_metric	Non-Icelandic only (replication)	ooc_meanpair_z | len_z	1.1869725431526443	0.22892212675360535	
+C_adjusted	Pooled (original analysis)	ooc_z | len_z + breadth_z	1.2765368784980708	0.023690043605180025	
+C_adjusted	Pooled (original analysis)	ooc_z | len_z + gtex_median_z	1.3140859954649278	0.012398848737992192	
+C_metric	Pooled (original analysis)	ooc_meanpair_z | len_z	1.2915661100373823	0.017429342891074902	
+length_imbalance_long_tertile	-	len hi vs lo oocyte		0.0035772581507764285	
+E_negctrl_long_split	ICE_del34	ooc_hi	1.7235555555555555	0.015596223430444823	77/452 vs 33/310
+E_negctrl_continuous	ICE_del34	ooc_z | len_z	1.1221024816172593	0.07334741281661056	
+E_negctrl_long_split	ICE_del1	ooc_hi	1.1244785014899958	0.712398133324424	47/452 vs 29/310
+E_negctrl_continuous	ICE_del1	ooc_z | len_z	1.0345250400249857	0.6119854814178314	
+E_negctrl_long_split	ICE_ins1	ooc_hi	1.5520224962145792	0.10384207838335752	50/452 vs 23/310
+E_negctrl_continuous	ICE_ins1	ooc_z | len_z	0.9936466502898248	0.9319208497216951	
+E_negctrl_long_split	DDB_nondup_ins34	ooc_hi	0.45481481481481484	0.4016443363449893	2/452 vs 3/310
+E_negctrl_continuous	DDB_nondup_ins34	ooc_z | len_z	1.2874525811894943	0.21411564434680042	
+F_MH_length_deciles	Iceland only (discovery)	ooc_hi within decile	3.099039629098135	0.0013530650377338754	
+F_MH_length_deciles	Non-Icelandic only (replication)	ooc_hi within decile	1.5041464319869295	0.20522671593406497	
+F_MH_length_deciles	Pooled (original analysis)	ooc_hi within decile	2.1681828126212976	0.0008537063773232892	
+F_MH_length_deciles	ICE_del34	ooc_hi within decile	1.4173261266564543	0.01224601937658469	
+F_MH_length_deciles	ICE_del1	ooc_hi within decile	1.225613839350704	0.15095483182679714	
+F_MH_length_deciles	ICE_ins1	ooc_hi within decile	1.1575572626409514	0.3605438236035674	
+F_MH_length_deciles	DDB_nondup_ins34	ooc_hi within decile	0.9936646631840838	0.8235108812672186	

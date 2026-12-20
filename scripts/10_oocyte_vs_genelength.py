@@ -13,7 +13,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 
 # 1. Load purified human oocyte expression (GSE107746)
 ooc = pd.read_csv(f"{BASE}/data/gtex/human_oocyte_GSE107746.txt.gz", sep="\t", index_col=0)

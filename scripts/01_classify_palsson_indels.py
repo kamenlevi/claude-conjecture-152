@@ -9,7 +9,7 @@ import pandas as pd
 import numpy as np
 from concurrent.futures import ThreadPoolExecutor
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 PALSSON = f"{BASE}/data/palsson_2024/DecodeGenetics-PalssonEtAl_Nature_2024-8e49794/data"
 OUT = f"{BASE}/results/palsson_ins_2to6_classified.tsv"
 

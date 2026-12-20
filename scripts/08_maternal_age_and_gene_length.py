@@ -11,7 +11,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 PALSSON = f"{BASE}/data/palsson_2024/DecodeGenetics-PalssonEtAl_Nature_2024-8e49794/data"
 
 ins = pd.read_csv(f"{BASE}/results/palsson_ins_2to6_classified.tsv", sep="\t")
@@ -99,7 +99,7 @@ m_out = u34[(u34["dist_conv"] > 10000) & (u34["mut_orig"] == "mother")]["mat_age
 base_m = pinfo[pinfo["ptype"] == "M"]["paab"].dropna()
 print(f"  Maternal inside conv<=10kb (n={len(m_in)}): mean={m_in.mean():.2f}, median={m_in.median():.1f}, values={sorted(m_in.tolist())}")
 print(f"  Maternal outside >10kb    (n={len(m_out)}): mean={m_out.mean():.2f}, median={m_out.median():.1f}")
-print(f"  MWU in vs out: p={stats.mannwhitneyu(m_in, m_out, alternative='greater').pvalue:.4g} | in vs cohort ({base_m.mean():.2f}): p={stats.mannwhitneyu(m_in, base_m, alternative='greater').pvalue:.4g}")
+print(f"  MWU in vs out (2-sided): p={stats.mannwhitneyu(m_in, m_out, alternative='two-sided').pvalue:.4g} | in vs cohort ({base_m.mean():.2f}): p={stats.mannwhitneyu(m_in, base_m, alternative='two-sided').pvalue:.4g}")
 
 print("\n=== 4. SEQUENCE MOTIF & GC CONTENT OF MATERNAL CONVERGENT vs PATERNAL 3-4 bp DUPS ===")
 u34["gc"] = u34["motif"].astype(str).apply(lambda s: (s.count("G")+s.count("C"))/len(s))

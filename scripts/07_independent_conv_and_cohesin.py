@@ -13,7 +13,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 ddb = pd.read_csv(f"{BASE}/results/denovodb_independent_ins34.tsv", sep="\t")
 pal = pd.read_csv(f"{BASE}/results/palsson_ins_2to6_classified.tsv", sep="\t")
 genes = pd.read_csv(f"{BASE}/results/gencode_v44_protein_coding.tsv", sep="\t")
@@ -77,7 +77,7 @@ for pmid, name in [(30545852, "SSC An 2018"), (28965761, "SSC Turner 2017"), (28
         k = (sub["dist_conv"] <= 10000).sum()
         kd = (sub["dist_div"] <= 10000).sum()
         enr = (k / len(sub)) / SNV_CONV_FRAC
-        pv = stats.binomtest(k, len(sub), SNV_CONV_FRAC, alternative="greater").pvalue
+        pv = stats.binomtest(k, len(sub), SNV_CONV_FRAC, alternative="two-sided").pvalue
         print(f"  {name:16s} | {cat:15s} (n={len(sub):3d}): Conv<=10kb={k:2d} ({100*k/len(sub):4.1f}%, {enr:4.2f}x, p={pv:.3g}) | Div<=10kb={kd:2d} ({100*kd/len(sub):4.1f}%)")
 
 # Pooled non-Icelandic dup_unrepeated
@@ -85,7 +85,7 @@ u_all = ddb[ddb["dup_cat"] == "dup_unrepeated"].drop_duplicates(subset=["Chr", "
 k_all = (u_all["dist_conv"] <= 10000).sum()
 kd_all = (u_all["dist_div"] <= 10000).sum()
 enr_all = (k_all / len(u_all)) / SNV_CONV_FRAC
-pv_all = stats.binomtest(k_all, len(u_all), SNV_CONV_FRAC, alternative="greater").pvalue
+pv_all = stats.binomtest(k_all, len(u_all), SNV_CONV_FRAC, alternative="two-sided").pvalue
 print(f"\n  POOLED NON-ICELANDIC dup_unrepeated (n={len(u_all)}): Conv<=10kb={k_all} ({100*k_all/len(u_all):.2f}%, {enr_all:.2f}x, p={pv_all:.3g}) | Div<=10kb={kd_all} ({100*kd_all/len(u_all):.2f}%)")
 
 # Compare Palsson dup_unrepeated against ENCODE RAD21 (cohesin) & CTCF!

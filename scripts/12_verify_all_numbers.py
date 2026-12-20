@@ -8,7 +8,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 PAL_RAW = f"{BASE}/data/palsson_2024/DecodeGenetics-PalssonEtAl_Nature_2024-8e49794/data"
 os.makedirs(f"{BASE}/tables", exist_ok=True)
 
@@ -56,7 +56,7 @@ for name, df in [("Iceland (Palsson 2025)", pal_gn), ("SSC (An 2018)", ssc_gn), 
     n5_nov = ((df_noig["n_ins34_non_self"] >= 5) & (~df_noig["in_gnomad"])).sum()
     n_ig10 = (df[np.array(ig_mask)]["n_ins34_non_self"] >= 10).sum()
     # Binomial p against conservative 0.5% background (Anthropic hotspots cover 0.23% of genome)
-    pv10 = stats.binomtest(n10, len(df_noig), 0.005, alternative="greater").pvalue
+    pv10 = stats.binomtest(n10, len(df_noig), 0.005, alternative="two-sided").pvalue
     print(f"  {name:24s} (non-IG n={len(df_noig):3d}, IG_ge10={n_ig10}): >=10: {n10:2d} ({100*n10/len(df_noig):4.1f}%, novel={n10_nov:2d}, p_vs_0.5%={pv10:.2e}) | >=5: {n5:3d} ({100*n5/len(df_noig):4.1f}%, novel={n5_nov:2d})")
 
 # Check SSC gnomAD SNV flatness inside >=10 vs <=4

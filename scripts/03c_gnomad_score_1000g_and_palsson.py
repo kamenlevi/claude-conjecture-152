@@ -12,7 +12,7 @@ import pandas as pd
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 TBI_DIR = f"{BASE}/results/tbi_cache"
 
 def scan_window(tbx, chrom, start, stop, query_pos=None, query_ref=None, query_alt=None):

@@ -1,0 +1,9 @@
+test	mat	pat	mat_pct	bg_mat	bg_pat	bg_mat_pct	OR	p_fisher_2s	p_binom_2s	p_binom_1s
+hotspot >=10/kb vs background 0-4/kb (all non-Icelandic phased)	6	1	85.71428571428571	11.0	25.0	30.555555555555557	13.636363636363637	0.010589088655781197		
+hotspot+moderate >=5/kb vs background 0-4/kb	6	3	66.66666666666667	11.0	25.0	30.555555555555557	4.545454545454546	0.06263746234489885		
+1000 Genomes only: hotspot vs background (same cohort, same methods)	5	1	83.33333333333333	10.0	21.0	32.25806451612903	10.5	0.030571012188659246		
+all hotspots vs 1000 Genomes background only	6	1	85.71428571428571	10.0	21.0	32.25806451612903	12.6	0.028379772961816305		
+hotspot >=10/kb vs 30% maternal null (binomial)	6	1	85.71428571428571						0.003790799999999999	0.003790799999999999
+hotspot >=10/kb vs 25% maternal null (binomial)	6	1	85.71428571428571						0.0013427734375	0.0013427734375
+hotspot >=10/kb, long-read only (excl. short-read HG00691) vs 30% maternal null (binomial)	5	1	83.33333333333333						0.010934999999999997	0.010934999999999997
+hotspot >=10/kb, long-read only (excl. short-read HG00691) vs 25% maternal null (binomial)	5	1	83.33333333333333						0.004638671875	0.004638671875

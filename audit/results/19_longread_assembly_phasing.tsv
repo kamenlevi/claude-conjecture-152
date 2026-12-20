@@ -1,0 +1,40 @@
+sample	chrom	pos	ref	alt	group	hap1	hap2	inserted_seq_in_assembly	expected_ins	assembly_origin	same_length_ins_15to60bp_on
+HG00609	chr6	5628610	T	TTAC	background_0to4 (g=0)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TAC	TAC	father	
+HG00735	chr14	81087211	A	ATACT	background_0to4 (g=0)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TACT	TACT	father	
+HG01106	chr5	10550175	G	GAGA	background_0to4 (g=0)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	AGA	AGA	mother	
+HG01150	chr1	237789526	T	TATTA	moderate_5to9 (g=5)	father: reference (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)		ATTA	insertion absent from assembly	
+HG01150	chr10	21963974	T	TTTCC	background_0to4 (g=0)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TTCC	TTCC	father	
+HG01150	chr10	39178450	C	CGAAT	background_0to4 (g=2)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	GAAT	GAAT	father	
+HG01258	chr3	183259891	T	TTAG	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TAG	TAG	father	
+HG01358	chr22	50334069	A	AAGGC	background_0to4 (g=0)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	AGGC	AGGC	mother	
+HG01358	chr3	46911164	T	TCCGA	background_0to4 (g=0)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	CCGA	CCGA	father	
+HG01361	chr2	77968461	A	ACTGC	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	CTGC	CTGC	father	
+HG01960	chr14	76518711	G	GGGGA	moderate_5to9 (g=9)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	GGGA	GGGA	father	
+HG01969	chr20	44689709	C	CCAG	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	CAG	CAG	father	
+HG01978	chr2	18123214	T	TTATG	background_0to4 (g=0)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TATG	TATG	father	
+HG01978	chr7	2376099	G	GTCTA	background_0to4 (g=1)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	TCTA	TCTA	mother	
+HG01981	chr18	40772267	G	GAAT	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	AAT	AAT	father	
+HG01981	chr3	73511890	T	TTCC	background_0to4 (g=2)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TCC	TCC	father	
+HG01981	chr8	114363849	C	CTAAA	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TAAA	TAAA	father	
+HG02015	chr13	51767526	A	AGAT	hotspot_ge10 (g=29)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	GAT	GAT	mother	
+HG02027	chr22	26661272	C	CAAT	background_0to4 (g=1)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	AAT	AAT	mother	
+HG02083	chr7	46282583	C	CAGTT	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	AGTT	AGTT	father	
+HG02135	chr4	163526321	T	TAAAC	hotspot_ge10 (g=20)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	AAAC	AAAC	mother	
+HG02300	chr2	12588358	A	AGCAT	background_0to4 (g=0)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	GCAT	GCAT	father	
+HG02514	chr10	12895817	G	GGAGT	hotspot_ge10 (g=18)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	GAGT	GAGT	mother	
+HG02514	chr22	23971451	G	GATA	background_0to4 (g=0)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	ATA	ATA	mother	
+HG02514	chr7	116636106	G	GTGT	background_0to4 (g=0)	father: reference (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)		TGT	insertion absent from assembly	
+HG02668	chr7	147958433	T	TCAC	background_0to4 (g=0)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	CAC	CAC	father	
+HG02698	chr7	8068848	T	TTTA	background_0to4 (g=1)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	TTA	TTA	mother	
+HG02841	chr11	9620019	A	AGAT	background_0to4 (g=2)	father: reference (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)		GAT	insertion absent from assembly	
+HG02841	chr6	102585946	C	CTTG	background_0to4 (g=0)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	TTG	TTG	mother	
+HG02984	chr2	171790554	T	TTTTC	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TTTC	TTTC	father	
+HG02984	chr3	197667676	G	GTGA	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TGA	TGA	father	
+HG03453	chr7	130026520	G	GAGAA	background_0to4 (g=4)	father: reference (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)		AGAA	insertion absent from assembly	
+HG03540	chr9	133971866	G	GTGCA	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	TGCA	TGCA	father	
+HG03688	chr7	24386486	T	TATC	background_0to4 (g=0)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	ATC	ATC	mother	
+HG03688	chr8	113699353	G	GTCAT	background_0to4 (g=1)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	TCAT	TCAT	mother	
+HG04115	chr4	144374298	C	CGCCT	background_0to4 (g=1)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	GCCT	GCCT	father	
+HG04160	chr11	17241393	C	CATG	background_0to4 (g=2)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	ATG	ATG	father	
+HG04187	chr6	119181256	C	CTAA	background_0to4 (g=0)	father: reference (n=1, MAPQ 60)	mother: INSERTION (n=1, MAPQ 60)	TAA	TAA	mother	
+HG04228	chr20	51408975	C	CACA	background_0to4 (g=2)	father: INSERTION (n=1, MAPQ 60)	mother: reference (n=1, MAPQ 60)	ACA	ACA	father	

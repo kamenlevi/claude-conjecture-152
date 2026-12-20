@@ -1,0 +1,17 @@
+Noyes 2026: 6633 DNMs; autosomal 3-4-bp insertions: 60
+dup_unrepeated: 7 (germline 7); CHM13 ref check 60/60; GRCh38 lift context match 53/60
+  sample chrom  pos_chm13 ref   alt   origin inheritance chrom38       pos38 strand38  lift_context_match  n_ins34_non_self   density_class
+11964_p1  chr4   14672312   G GTACC germline    paternal    chr4  14692523.0        +                True               0.0 background_0to4
+12832_p1  chr1  227572792   T TATCA germline    paternal    chr1 228383956.0        +               False               2.0 background_0to4
+13530_p1 chr13  100937224   C CAGTT germline    maternal   chr13 101721223.0        +               False              39.0    hotspot_ge10
+14232_p1  chr3   20104192   C CTTTG germline    paternal    chr3  20100098.0        +                True               1.0 background_0to4
+14350_s1 chr10  116760690   T  TCTA germline    paternal   chr10 115866598.0        +                True               1.0 background_0to4
+14543_s1  chr1   69641765   T TAGAC germline    paternal    chr1  69764726.0        +                True               7.0   moderate_5to9
+14543_s1 chr20   47042559   C  CAGG germline    maternal   chr20  45306682.0        +                True               0.0 background_0to4
+
+Germline dup_unrepeated by density class and parent:
+inheritance      maternal  paternal
+density_class                      
+background_0to4         1         4
+moderate_5to9           0         1
+hotspot_ge10            1         0

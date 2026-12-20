@@ -1,0 +1,10 @@
+Background windows with failed fetch (excluded, not zero-filled): 0
+  Iceland (Palsson 2025)                 >=10/kb dup 69/818 (8.4%) vs SNV 3/500 (0.60%, 95% CI 0.20-1.75%) | OR=15.26, two-sided Fisher p=8.21e-12
+  Iceland (Palsson 2025)                 >=5/kb  dup 133/818 (16.3%) vs SNV 12/500 (2.40%, 95% CI 1.38-4.15%) | OR=7.90, two-sided Fisher p=2.22e-17
+  SSC An 2018                            >=10/kb dup 24/334 (7.2%) vs SNV 2/500 (0.40%, 95% CI 0.11-1.45%) | OR=19.28, two-sided Fisher p=2.26e-08
+  SSC An 2018                            >=5/kb  dup 47/334 (14.1%) vs SNV 10/500 (2.00%, 95% CI 1.09-3.64%) | OR=8.02, two-sided Fisher p=1.58e-11
+  1000G Ng 2022 (non-IG)                 >=10/kb dup 13/196 (6.6%) vs SNV 7/500 (1.40%, 95% CI 0.68-2.86%) | OR=5.00, two-sided Fisher p=0.000548
+  1000G Ng 2022 (non-IG)                 >=5/kb  dup 21/196 (10.7%) vs SNV 30/500 (6.00%, 95% CI 4.23-8.44%) | OR=1.88, two-sided Fisher p=0.0362
+  MSSNG Yuen 2017 (SNV background only)  >=10/kb SNV 1/500 (0.20%, 95% CI 0.04-1.12%)
+  MSSNG Yuen 2017 (SNV background only)  >=5/kb  SNV 15/500 (3.00%, 95% CI 1.83-4.89%)
+Saved audit/results/16b_hotspot_vs_empirical_background.tsv

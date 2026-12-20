@@ -1,0 +1,7 @@
+sample	chromosome	T2T-CHM13v2.0 position	ref	alt	indel size	variant origin	inheritance	children with allele	hs1_ref_ok	dup_cat	Chr38	pos38	strand38	hg38_ref_ok	n_ins34_non_self	in_gnomad	dist_conv
+NA12887	chr2	215079538	A	AGAT	3	germline	paternal		True	dup_unrepeated	chr2	214595026	+	True	1	False	760080.0
+NA12878	chr4	91174636	T	TACA	3	germline	paternal	NA12882;NA12879	True	dup_unrepeated	chr4	87848202	+	True	2	False	235761.0
+NA12878	chr4	159724768	G	GATC	3	germline	paternal	NA12886;NA12881;NA12882;NA12884	True	dup_unrepeated	chr4	156379290	+	True	0	False	458297.0
+NA12886	chr5	139451881	G	GAAGT	4	germline	cannot_determine	200101;200105;200106	True	dup_unrepeated	chr5	138925732	+	True	2	False	442726.0
+NA12881	chr1	90376686	G	GAGAA	4	germline	cannot_determine		True	dup_unrepeated	chr1	90532301	+	True	0	False	1536734.0
+NA12884	chr7	25892260	C	CAGCT	4	germline	cannot_determine		True	dup_unrepeated	chr7	25756811	+	True	0	False	1060537.0

@@ -7,7 +7,7 @@ and save clean genomic interval tables for downstream hotspot & mechanism tests.
 import gzip, re
 import pandas as pd
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 GTF = f"{BASE}/data/gencode/gencode.v44.basic.annotation.gtf.gz"
 AUTOSOMES = {f"chr{i}" for i in range(1, 23)}
 

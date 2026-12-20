@@ -10,7 +10,7 @@ import pandas as pd
 import numpy as np
 from concurrent.futures import ThreadPoolExecutor
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 ins = pd.read_csv(f"{BASE}/results/palsson_ins_2to6_classified.tsv", sep="\t")
 u = ins[(ins["dup_cat"] == "dup_unrepeated") & (ins["dlen"].isin([2, 3, 4, 5, 6]))].copy()
 

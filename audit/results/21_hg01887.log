@@ -1,0 +1,366 @@
+[2026-12-20 01:40:24] prepared: 23 informative SNPs within +/-7000 bp -> 21 clean probes; 9 anchors; dnm_alt=TTTCCACAAGAACTTCTGTATAATTAATTTTAAACTACATAATC dnm_ref=TTTCCACAAGAACTTCTGTATAATTTTAAACTACATAATC
+[2026-12-20 01:40:55] streaming file 1/4 m54306Ue_210830_185043.5mc.hifi_reads.bam from voffset None
+[2026-12-20 01:40:55] captured read #1: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:40:56] captured read #2: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:40:56] captured read #3: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:40:56] captured read #4: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:40:57] captured read #5: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:40:57] captured read #6: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:40:58] captured read #7: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:40:58] captured read #8: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:40:58] captured read #9: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:40:59] captured read #10: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:00] captured read #11: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:00] captured read #12: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:00] captured read #13: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:00] captured read #14: dnm=nocov mat_snps=0 pat_snps=3 -> father
+[2026-12-20 01:41:01] captured read #15: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:01] captured read #16: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:01] captured read #17: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:01] captured read #18: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:02] captured read #19: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:02] captured read #20: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:03] captured read #21: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:04] captured read #22: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:04] captured read #23: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:04] captured read #24: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:04] captured read #25: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:05] captured read #26: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:05] captured read #27: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:05] captured read #28: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:05] captured read #29: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:05] captured read #30: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:05] captured read #31: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:06] captured read #32: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:06] captured read #33: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:06] captured read #34: dnm=nocov mat_snps=2 pat_snps=3 -> None
+[2026-12-20 01:41:07] captured read #35: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:08] captured read #36: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:08] captured read #37: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:08] captured read #38: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:08] captured read #39: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:09] captured read #40: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:09] captured read #41: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:10] captured read #42: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:10] captured read #43: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:11] captured read #44: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:11] captured read #45: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:11] captured read #46: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:11] captured read #47: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:12] captured read #48: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:13] captured read #49: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:14] captured read #50: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:15] captured read #51: dnm=nocov mat_snps=0 pat_snps=3 -> father
+[2026-12-20 01:41:15] captured read #52: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:16] captured read #53: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:16] captured read #54: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:16] captured read #55: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:16] captured read #56: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:16] captured read #57: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:16] captured read #58: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:17] captured read #59: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:17] captured read #60: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:18] captured read #61: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:19] captured read #62: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:19] captured read #63: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:20] captured read #64: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:21] captured read #65: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:21] captured read #66: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:21] captured read #67: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:22] captured read #68: dnm=nocov mat_snps=2 pat_snps=2 -> None
+[2026-12-20 01:41:23] captured read #69: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:23] captured read #70: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:24] captured read #71: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:25] captured read #72: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:25] captured read #73: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:25] captured read #74: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:25] captured read #75: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:26] captured read #76: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:26] captured read #77: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:26] captured read #78: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:27] captured read #79: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:27] captured read #80: dnm=nocov mat_snps=0 pat_snps=3 -> father
+[2026-12-20 01:41:27] captured read #81: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:27] captured read #82: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:27] captured read #83: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:28] captured read #84: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:28] captured read #85: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:28] captured read #86: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:28] captured read #87: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:29] captured read #88: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:29] captured read #89: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:29] captured read #90: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:30] captured read #91: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:30] captured read #92: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:30] captured read #93: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:30] captured read #94: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:30] captured read #95: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:31] captured read #96: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:31] captured read #97: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:31] captured read #98: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:31] captured read #99: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:31] captured read #100: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:31] captured read #101: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:41:32] captured read #102: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:32] captured read #103: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:32] captured read #104: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:32] captured read #105: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:33] captured read #106: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:33] captured read #107: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:34] captured read #108: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:34] captured read #109: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:34] captured read #110: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:34] captured read #111: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:34] captured read #112: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:34] captured read #113: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:34] captured read #114: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:35] captured read #115: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:35] captured read #116: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:35] captured read #117: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:36] captured read #118: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:36] captured read #119: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:36] captured read #120: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:36] captured read #121: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:36] captured read #122: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:37] captured read #123: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:37] captured read #124: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:37] captured read #125: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:41:37] captured read #126: dnm=nocov mat_snps=1 pat_snps=3 -> None
+[2026-12-20 01:41:37] captured read #127: dnm=nocov mat_snps=2 pat_snps=1 -> None
+[2026-12-20 01:41:39] captured read #128: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:39] captured read #129: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:39] captured read #130: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:39] captured read #131: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:40] captured read #132: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:40] captured read #133: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:40] captured read #134: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:40] captured read #135: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:40] captured read #136: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:41:41] captured read #137: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:41] captured read #138: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:41] captured read #139: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:41] captured read #140: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:42] captured read #141: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:42] captured read #142: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:42] captured read #143: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:41:42] captured read #144: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:41:42] captured read #145: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:41:43] captured read #146: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:42:54] captured read #147: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:43:05] captured read #148: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:43:07] captured read #149: dnm=nocov mat_snps=0 pat_snps=3 -> father
+[2026-12-20 01:43:09] captured read #150: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:10] captured read #151: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:43:13] captured read #152: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:43:18] captured read #153: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:20] captured read #154: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:43:20] captured read #155: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:43:22] captured read #156: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:43:25] captured read #157: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:28] captured read #158: dnm=nocov mat_snps=2 pat_snps=1 -> None
+[2026-12-20 01:43:28] captured read #159: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:43:29] captured read #160: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:31] captured read #161: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:43:32] captured read #162: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:43:32] captured read #163: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:43:36] captured read #164: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:38] captured read #165: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:43:38] captured read #166: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:42] captured read #167: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:46] captured read #168: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:43:49] captured read #169: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:50] captured read #170: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:43:53] captured read #171: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:43:55] captured read #172: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:57] captured read #173: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:57] captured read #174: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:43:58] captured read #175: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:43:58] captured read #176: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:44:00] captured read #177: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:00] captured read #178: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:44:02] captured read #179: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:44:03] captured read #180: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:44:03] captured read #181: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:44:10] captured read #182: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:44:12] captured read #183: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:44:13] captured read #184: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:44:13] captured read #185: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:44:14] captured read #186: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:44:16] captured read #187: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:16] captured read #188: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:18] captured read #189: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:44:18] captured read #190: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:19] captured read #191: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:44:21] captured read #192: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:24] captured read #193: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:24] captured read #194: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:24] captured read #195: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:25] captured read #196: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:44:27] captured read #197: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:44:28] captured read #198: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:34] captured read #199: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:44:34] captured read #200: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:44:38] captured read #201: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:40] captured read #202: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:45] captured read #203: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:51] captured read #204: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:44:51] captured read #205: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:44:52] captured read #206: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:54] captured read #207: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:55] captured read #208: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:44:56] captured read #209: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:44:59] captured read #210: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:02] captured read #211: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:02] captured read #212: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:03] captured read #213: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:04] captured read #214: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:04] captured read #215: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:05] captured read #216: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:05] captured read #217: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:05] captured read #218: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:06] captured read #219: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:06] captured read #220: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:07] captured read #221: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:07] captured read #222: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:07] captured read #223: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:07] captured read #224: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:08] captured read #225: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:08] captured read #226: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:08] captured read #227: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:09] captured read #228: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:45:09] captured read #229: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:09] captured read #230: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:09] captured read #231: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:09] captured read #232: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:10] captured read #233: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:10] captured read #234: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:11] captured read #235: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:11] captured read #236: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:11] captured read #237: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:11] captured read #238: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:11] captured read #239: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:11] captured read #240: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:11] captured read #241: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:11] captured read #242: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:11] captured read #243: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:12] captured read #244: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:12] captured read #245: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:12] captured read #246: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:12] captured read #247: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:13] captured read #248: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:13] captured read #249: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:13] captured read #250: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:14] captured read #251: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:14] captured read #252: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:14] captured read #253: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:45:14] captured read #254: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:14] captured read #255: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:15] captured read #256: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:15] captured read #257: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:15] captured read #258: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:15] captured read #259: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:16] captured read #260: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:16] captured read #261: dnm=nocov mat_snps=0 pat_snps=3 -> father
+[2026-12-20 01:45:18] captured read #262: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:18] captured read #263: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:18] captured read #264: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:18] captured read #265: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:19] captured read #266: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:19] captured read #267: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:19] captured read #268: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:20] captured read #269: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:20] captured read #270: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:21] captured read #271: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:45:21] captured read #272: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:21] captured read #273: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:22] captured read #274: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:23] captured read #275: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:23] captured read #276: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:23] captured read #277: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:23] captured read #278: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:25] captured read #279: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:25] captured read #280: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:25] captured read #281: dnm=nocov mat_snps=2 pat_snps=0 -> mother
+[2026-12-20 01:45:26] captured read #282: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:26] captured read #283: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:26] captured read #284: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:26] captured read #285: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:27] captured read #286: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:27] captured read #287: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:28] captured read #288: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:28] captured read #289: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:45:29] captured read #290: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:29] captured read #291: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:30] captured read #292: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:31] captured read #293: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:32] captured read #294: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:32] captured read #295: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:34] captured read #296: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:34] captured read #297: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:34] captured read #298: dnm=nocov mat_snps=2 pat_snps=0 -> mother
+[2026-12-20 01:45:34] captured read #299: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:45:35] captured read #300: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:36] captured read #301: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:36] captured read #302: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:38] captured read #303: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:38] captured read #304: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:38] captured read #305: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:39] captured read #306: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:39] captured read #307: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:39] captured read #308: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:40] captured read #309: dnm=nocov mat_snps=1 pat_snps=1 -> None
+[2026-12-20 01:45:40] captured read #310: dnm=nocov mat_snps=1 pat_snps=0 -> None
+[2026-12-20 01:45:41] captured read #311: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:44] captured read #312: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:44] captured read #313: dnm=nocov mat_snps=0 pat_snps=1 -> None
+[2026-12-20 01:45:44] captured read #314: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:45:45] captured read #315: dnm=nocov mat_snps=1 pat_snps=2 -> None
+[2026-12-20 01:45:55] captured read #316: dnm=nocov mat_snps=0 pat_snps=2 -> father
+[2026-12-20 01:45:55] captured read #317: dnm=nocov mat_snps=0 pat_snps=0 -> None
+[2026-12-20 01:52:26] streaming file 1/4 m54306Ue_210830_185043.5mc.hifi_reads.bam from voffset None
+[2026-12-20 01:55:00] progress: file 1, 5,000 reads total, ~0.3 GB into this file, 30 reads/s, DNM-spanning reads 0, flank-only 0
+[2026-12-20 01:55:00] stopping after 5000 reads (test mode)
+[2026-12-20 01:59:19] streaming file 1/4 m54306Ue_210830_185043.5mc.hifi_reads.bam from voffset 18842044727296
+[2026-12-20 02:09:54] STOPPED by Claude: Mac is on an iPhone hotspot (gateway 172.20.10.1); not streaming ~40-100 GB over mobile data without Kamen's OK. Resume with the README command on a normal connection.
+[2026-12-20 11:09:35] RESTARTED with Kamen's OK (unlimited data): 4 parallel workers, stricter 3+2 stop rule
+[2026-12-20 11:09:41] [f1] streaming m54306Ue_210901_041827.5mc.hifi_reads.bam from voffset None
+[2026-12-20 11:09:41] [f3] streaming m64055e_210831_160520.5mc.hifi_reads.bam from voffset None
+[2026-12-20 11:09:41] [f2] streaming m64055e_210828_161538.5mc.hifi_reads.bam from voffset None
+[2026-12-20 11:09:42] [f0] streaming m54306Ue_210830_185043.5mc.hifi_reads.bam from voffset 18842044727296
+[2026-12-20 11:14:45] [f0] progress: 20,000 reads, ~1.1 GB into file, 48 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:16:15] [f3] progress: 20,000 reads, ~1.2 GB into file, 50 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:16:28] [f1] progress: 20,000 reads, ~1.2 GB into file, 49 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:16:35] [f2] progress: 20,000 reads, ~1.2 GB into file, 48 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:18:52] [f0] progress: 40,000 reads, ~2.3 GB into file, 63 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:20:38] [f3] progress: 40,000 reads, ~2.4 GB into file, 60 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:20:54] [f2] progress: 40,000 reads, ~2.4 GB into file, 59 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:20:59] [f1] progress: 40,000 reads, ~2.4 GB into file, 59 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:24:03] [f0] progress: 60,000 reads, ~3.5 GB into file, 63 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:24:58] [f3] progress: 60,000 reads, ~3.5 GB into file, 65 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:25:53] [f1] progress: 60,000 reads, ~3.7 GB into file, 61 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:26:26] [f2] progress: 60,000 reads, ~3.7 GB into file, 59 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:29:41] [f0] progress: 80,000 reads, ~4.6 GB into file, 62 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:30:47] [f3] progress: 80,000 reads, ~4.7 GB into file, 63 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:32:04] [f1] progress: 80,000 reads, ~4.9 GB into file, 59 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:33:30] [f2] progress: 80,000 reads, ~4.9 GB into file, 56 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:36:08] [f0] progress: 100,000 reads, ~5.8 GB into file, 60 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:36:32] [f3] progress: 100,000 reads, ~5.9 GB into file, 62 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:37:12] [f1] progress: 100,000 reads, ~6.1 GB into file, 60 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:38:18] [f2] progress: 100,000 reads, ~6.1 GB into file, 58 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:39:47] [f0] progress: 120,000 reads, ~6.9 GB into file, 63 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:40:12] [f3] progress: 120,000 reads, ~7.0 GB into file, 65 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:40:52] [f1] progress: 120,000 reads, ~7.4 GB into file, 64 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:42:23] [f2] progress: 120,000 reads, ~7.3 GB into file, 61 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:43:28] [f0] progress: 140,000 reads, ~8.1 GB into file, 66 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:45:18] [f3] progress: 140,000 reads, ~8.2 GB into file, 65 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:45:25] [f0] DNM-spanning read: dnm=alt mat_snps=12 pat_snps=0 -> mother (all workers: 1 spanning reads)
+[2026-12-20 11:46:18] [f1] progress: 140,000 reads, ~8.6 GB into file, 64 reads/s, spanning 0, flank-only 0
+[2026-12-20 11:46:40] restarted with a total bandwidth cap of 3 MB/s (file 21_hg01887_rate_MBps.txt)
+[2026-12-20 11:46:48] [f2] streaming m64055e_210828_161538.5mc.hifi_reads.bam from voffset 480101392121856 (cap 3 MB/s total)
+[2026-12-20 11:46:48] [f0] streaming m54306Ue_210830_185043.5mc.hifi_reads.bam from voffset 550786921070592 (cap 3 MB/s total)
+[2026-12-20 11:46:48] [f3] streaming m64055e_210831_160520.5mc.hifi_reads.bam from voffset 538700430049280 (cap 3 MB/s total)
+[2026-12-20 11:46:48] [f1] streaming m54306Ue_210901_041827.5mc.hifi_reads.bam from voffset 563157419425792 (cap 3 MB/s total)
+[2026-12-20 12:06:09] [f0] progress: 160,000 reads, ~9.3 GB into file, 13 reads/s, spanning 1, flank-only 0
+[2026-12-20 12:12:55] [f3] progress: 160,000 reads, ~9.4 GB into file, 13 reads/s, spanning 0, flank-only 0
+[2026-12-20 12:14:04] [f2] progress: 140,000 reads, ~8.6 GB into file, 12 reads/s, spanning 0, flank-only 0
+[2026-12-20 12:14:17] [f1] progress: 160,000 reads, ~9.8 GB into file, 12 reads/s, spanning 0, flank-only 0

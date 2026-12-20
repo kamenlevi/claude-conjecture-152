@@ -11,7 +11,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 PALSSON = f"{BASE}/data/palsson_2024/DecodeGenetics-PalssonEtAl_Nature_2024-8e49794/data"
 
 dnms = pd.read_csv(f"{PALSSON}/DNMs/dnms.tsv", sep="\t", comment="#")

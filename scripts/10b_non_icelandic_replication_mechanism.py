@@ -11,7 +11,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 ddb = pd.read_csv(f"{BASE}/results/denovodb_independent_ins34.tsv", sep="\t")
 genes = pd.read_csv(f"{BASE}/results/gencode_v44_protein_coding.tsv", sep="\t")
 pairs = pd.read_csv(f"{BASE}/results/gencode_v44_convergent_pairs.tsv", sep="\t")
@@ -55,7 +55,7 @@ cn = pd.cut(nd["rel_pos_3p"].dropna(), bins=bins, labels=labels).value_counts().
 for lab in labels:
     print(f"  {lab:14s}: dup_unrepeated={cu[lab]:3d} ({100*cu[lab]/cu.sum():5.1f}%) | non_dup control={cn[lab]:3d} ({100*cn[lab]/cn.sum():5.1f}%)")
 # Chi-square / binomial test of 3' quintile (80-100%) vs uniform 20% and vs non_dup control!
-pv_unif = stats.binomtest(int(cu["80-100% (3')"]), int(cu.sum()), 0.20, alternative="greater").pvalue
+pv_unif = stats.binomtest(int(cu["80-100% (3')"]), int(cu.sum()), 0.20, alternative="two-sided").pvalue
 _, pv_ctrl = stats.fisher_exact([[int(cu["80-100% (3')"]), int(cu.sum() - cu["80-100% (3')"])],
                                   [int(cn["80-100% (3')"]), int(cn.sum() - cn["80-100% (3')"])]])
 q3_u, q3_n = cu.iloc[-1], cn.iloc[-1]

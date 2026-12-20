@@ -12,3 +12,11 @@ __pycache__/
 *.toc
 *.fls
 *.fdb_latexmk
+# audit job state and caches
+fixes_claude
+audit/results/*cache*.json
+audit/results/21_hg01887_checkpoint*.json
+audit/results/*.pids
+audit/results/*.stdout
+!audit/results/*.log
+CLAUDE_REVIEW_PROMPT.md

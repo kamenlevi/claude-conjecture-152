@@ -1,0 +1,41 @@
+Convergent pairs analysed: 2287 | hits: Iceland=44, non-Icelandic=50, pooled=90
+Overlapping +/-10 kb windows (midpoints <20 kb apart): 49 pairs (not independent; minor)
+
+=== A. Original design (length tertile x overall oocyte median split), with formal interaction LRT ===
+  Iceland only (discovery)           S: 4/306 vs 1/457 OR=6.04 p=0.16 | M: 5/386 vs 5/376 OR=0.97 p=1 | L: 27/452 vs 2/310 OR=9.78 p=6.1e-05 || interaction LRT (2 df) p=0.0366
+  Non-Icelandic only (replication)   S: 5/306 vs 9/457 OR=0.83 p=0.79 | M: 4/386 vs 4/376 OR=0.97 p=1 | L: 25/452 vs 3/310 OR=5.99 p=0.00065 || interaction LRT (2 df) p=0.0206
+  Pooled (original analysis)         S: 9/306 vs 10/457 OR=1.35 p=0.64 | M: 9/386 vs 9/376 OR=0.97 p=1 | L: 48/452 vs 5/310 OR=7.25 p=3.3e-07 || interaction LRT (2 df) p=0.00243
+
+=== B. Continuous model: y ~ ooc_z + len_z + ooc_z:len_z (Wald for mains, LRT for interaction) ===
+  Iceland only (discovery)           additive: oocyte OR/SD=1.40 (p=0.0139), length OR/SD=2.56 (p=4.11e-08) | interaction b=-0.159, LRT p=0.253
+  Non-Icelandic only (replication)   additive: oocyte OR/SD=1.24 (p=0.103), length OR/SD=1.58 (p=0.00215) | interaction b=+0.081, LRT p=0.542
+  Pooled (original analysis)         additive: oocyte OR/SD=1.31 (p=0.00514), length OR/SD=1.90 (p=3.72e-08) | interaction b=-0.023, LRT p=0.822
+
+=== C. Oocyte effect adjusted for length + expression breadth / GTEx median (additive) ===
+  Iceland only (discovery)           adj breadth_z: oocyte OR/SD=1.35 p=0.047 | adj gtex_median_z: oocyte OR/SD=1.34 p=0.055 | mean-of-pair metric: OR/SD=1.43 p=0.0192
+  Non-Icelandic only (replication)   adj breadth_z: oocyte OR/SD=1.19 p=0.223 | adj gtex_median_z: oocyte OR/SD=1.26 p=0.113 | mean-of-pair metric: OR/SD=1.19 p=0.229
+  Pooled (original analysis)         adj breadth_z: oocyte OR/SD=1.28 p=0.0237 | adj gtex_median_z: oocyte OR/SD=1.31 p=0.0124 | mean-of-pair metric: OR/SD=1.29 p=0.0174
+
+=== D. Specificity: long-tertile median-split OR for oocyte vs all 54 GTEx tissues (same design) ===
+  Iceland only (discovery)           oocyte long-OR=9.78 ranks 1/55; continuous adj-length rank 9/55 | GTEx tissues with p<0.05 (long split): 4 | top5: Oocyte (GSE107746) 9.78, Brain - Cerebellum 3.05, Brain - Cerebellar Hemisphere 2.56, Brain - Cortex 2.41, Spleen 2.41
+  Non-Icelandic only (replication)   oocyte long-OR=5.99 ranks 1/55; continuous adj-length rank 1/55 | GTEx tissues with p<0.05 (long split): 19 | top5: Oocyte (GSE107746) 5.99, Heart - Atrial Appendage 3.43, Spleen 3.27, Pituitary 3.13, Prostate 3.08
+  Pooled (original analysis)         oocyte long-OR=7.25 ranks 1/55; continuous adj-length rank 2/55 | GTEx tissues with p<0.05 (long split): 23 | top5: Oocyte (GSE107746) 7.25, Spleen 2.84, Lung 2.31, Ovary 2.31, Brain - Cerebellum 2.28
+
+  Long tertile: n high/low oocyte = 452/310; median pair length 67.3 vs 59.0 kb (MW p=0.00358)
+
+=== E. Negative-control outcomes through the identical design ===
+  ICE_del34          hits= 251 | long split 77/452 vs 33/310 OR=1.72 p=0.016 | continuous oocyte OR/SD=1.12 p=0.0733 | tertile x hi LRT p=0.407
+  ICE_del1           hits= 245 | long split 47/452 vs 29/310 OR=1.12 p=0.71 | continuous oocyte OR/SD=1.03 p=0.612 | tertile x hi LRT p=0.396
+  ICE_ins1           hits= 202 | long split 50/452 vs 23/310 OR=1.55 p=0.1 | continuous oocyte OR/SD=0.99 p=0.932 | tertile x hi LRT p=0.442
+  DDB_nondup_ins34   hits=  18 | long split 2/452 vs 3/310 OR=0.45 p=0.4 | continuous oocyte OR/SD=1.29 p=0.214 | tertile x hi LRT p=0.438
+
+=== F. Length-matched Mantel-Haenszel: oocyte split WITHIN each gene-length decile ===
+  Iceland only (discovery)           MH OR=3.10, p=0.00135
+  Non-Icelandic only (replication)   MH OR=1.50, p=0.205
+  Pooled (original analysis)         MH OR=2.17, p=0.000854
+  ICE_del34                          MH OR=1.42, p=0.0122
+  ICE_del1                           MH OR=1.23, p=0.151
+  ICE_ins1                           MH OR=1.16, p=0.361
+  DDB_nondup_ins34                   MH OR=0.99, p=0.824
+
+Saved audit/results/15_oocyte_length_proper.tsv and 15_tissue_specificity_all_gtex.tsv

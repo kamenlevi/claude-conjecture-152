@@ -1,0 +1,9 @@
+HG01114 chr19:55494262 A>AAAC [hotspot_ge10 (g=14)] carrier=hap2 haps=('A', 'AAAC')
+   child het SNPs +/-100kb: 3734 | informative votes for hap2 parent: mother=0, father=119
+   nearest votes: [(55493534, 'father'), (55493489, 'father'), (55495608, 'father'), (55492768, 'father'), (55492713, 'father'), (55492645, 'father')]
+   => ORIGIN: father  (short-read result: unphased)
+NA19983 chr2:227002830 G>GTCTT [hotspot_ge10 (g=12)] carrier=hap2 haps=('G', 'GTCTT')
+   child het SNPs +/-100kb: 373 | informative votes for hap2 parent: mother=248, father=0
+   nearest votes: [(227003003, 'mother'), (227002074, 'mother'), (227001781, 'mother'), (227001164, 'mother'), (227000944, 'mother'), (226999805, 'mother')]
+   => ORIGIN: mother  (short-read result: mother (3M:0P))
+Saved audit/results/19b_hgsvc3_dipcall_phasing.tsv

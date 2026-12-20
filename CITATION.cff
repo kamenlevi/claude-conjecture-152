@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite them as below."
+title: "Testing Claude Conjecture #152: de novo 3-4-bp tandem duplications at indel hotspots and convergent gene ends (code, tables and manuscript)"
+authors:
+  - family-names: Levi
+    given-names: Kamen Petrov
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0003-1626-5919"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/kamenlevi/claude-conjecture-152"
+keywords:
+  - de novo mutation
+  - parent of origin
+  - tandem duplication
+  - gnomAD
+  - long-read sequencing
+  - Claude Conjectures

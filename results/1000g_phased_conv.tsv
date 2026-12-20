@@ -1,0 +1,11 @@
+Chr	pos	Ref	Alt	dlen	sample	father	mother	pop	spop	group	n_ins34_non_self	dist_conv	child_alt	child_ref	child_vaf	father_alt	father_ref	mother_alt	mother_ref	dnm_valid	status
+chr12	911872	A	AATT	3	NA10860	NA11992	NA11993	CEU	EUR	conv_3prime		278.0	22	15	0.595	0	31	0	28	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr13	51767526	A	AGAT	3	HG02015	HG02017	HG02016	KHV	EAS	conv_3prime		1696.0	13	21	0.382	0	23	0	37	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr2	227002830	G	GTCTT	4	NA19983	NA19982	NA19713	ASW	AFR	conv_3prime		1866.0	20	18	0.526	0	40	1	19	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr19	38406393	C	CTCAG	4	NA12802	NA12814	NA12815	CEU	EUR	conv_3prime		2676.0	14	19	0.424	0	25	0	25	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr22	23971451	G	GATA	3	HG02514	HG02512	HG02513	KHV	EAS	conv_3prime		98.0	9	32	0.22	0	28	0	27	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr3	46911164	T	TCCGA	4	HG01358	HG01356	HG01357	CLM	AMR	conv_3prime		1598.0	13	19	0.406	0	27	0	35	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr2	27130052	G	GGGGT	4	HG02596	HG02594	HG02595	GWD	AFR	conv_3prime		732.0	14	21	0.4	0	32	0	36	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr4	163526321	T	TAAAC	4	HG02135	HG02137	HG02136	KHV	EAS	conv_3prime		3903.0	11	23	0.324	0	31	0	30	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr9	32448873	A	AAACT	4	NA19202	NA19200	NA19201	YRI	AFR	conv_3prime		6162.0	13	14	0.481	0	29	0	31	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo
+chr9	101425322	G	GTGC	3	HG02563	HG02561	HG02562	GWD	AFR	conv_3prime		9712.0	13	24	0.351	0	24	0	38	TRUE_DNM	err:invalid file `b'https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/wo

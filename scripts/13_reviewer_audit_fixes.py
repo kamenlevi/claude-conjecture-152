@@ -20,7 +20,7 @@ import pandas as pd
 import numpy as np
 from scipy import stats
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-152"
+BASE = str(__import__("pathlib").Path(__file__).resolve().parents[1])  # repository root
 PAL_RAW = f"{BASE}/data/palsson_2024/DecodeGenetics-PalssonEtAl_Nature_2024-8e49794/data"
 TBI_DIR = f"{BASE}/results/tbi_cache"
 CHAIN_PATH = f"{BASE}/data/ucsc/hs1ToHg38.over.chain.gz"

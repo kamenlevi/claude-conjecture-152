@@ -1,0 +1,15 @@
+{
+  "title": "Testing Claude Conjecture #152: de novo 3-4-bp tandem duplications at indel hotspots and convergent gene ends (code, tables and manuscript)",
+  "upload_type": "software",
+  "description": "Code, derived tables, figures and manuscript for an independent test of Claude Conjecture #152 (https://conjectures.claude.com/genome-gazing/152), which proposes that de novo 3-4-bp tandem duplications in human genomic indel hotspots are predominantly maternal. Uses only public data (Palsson et al. 2025, denovo-db v1.8, gnomAD v4.1.1, 1000 Genomes, HPRC release 2, HGSVC3, Noyes et al. 2026). Code: MIT licence. Manuscript, figures and derived tables: CC BY 4.0. Analysis carried out with Google Antigravity (Gemini) and Anthropic Claude under the author's direction; see the manuscript's AI disclosure.",
+  "creators": [
+    {"name": "Levi, Kamen Petrov", "affiliation": "Independent researcher", "orcid": "0009-0003-1626-5919"}
+  ],
+  "license": "MIT",
+  "keywords": ["de novo mutation", "parent of origin", "tandem duplication", "gnomAD", "long-read sequencing", "Claude Conjectures"],
+  "related_identifiers": [
+    {"identifier": "https://conjectures.claude.com/genome-gazing/152", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "10.5281/zenodo.25365670", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.1038/s41467-026-70342-1", "relation": "references", "scheme": "doi"}
+  ]
+}

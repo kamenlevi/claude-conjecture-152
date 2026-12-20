@@ -1,0 +1,30 @@
+=== TEXT TO PASTE INTO "SEND FEEDBACK" ON https://conjectures.claude.com/genome-gazing/152 (revised 2026-12-20 after code audit) ===
+
+Subject: Reproduction, multi-cohort hotspot replication, and 1000G 30x CRAM audit of Conjecture #152
+
+Author: Kamen Petrov Levi (Independent Researcher)
+ORCID: https://orcid.org/0009-0003-1626-5919
+Email: kamenlevi@gmail.com
+Code / data DOI: [INSERT ZENODO DOI + GITHUB URL HERE]
+
+Summary of an independent computational audit of Conjecture #152, addressing the four limitations listed on the conjecture page and separating re-analysis of the Icelandic discovery cohort from independent non-Icelandic replication:
+
+1. Re-analysis of Palsson et al. 2025 with gnomAD v4.1.1 (robustness check, not independent replication):
+   Streaming gnomAD v4.1.1 genome VCFs over +/-500 bp and excluding the query variant itself reproduces all 818 autosomal 3-4-bp dup_unrepeated calls; >=10/kb hotspots are 90.0% maternal (36M vs 4P at 35 distinct loci; OR = 21.28, two-sided Fisher p = 1.12e-13 vs 29.7% in 0-4/kb), 94.4% for variants absent from gnomAD (17M vs 1P) and 87.5% in >80%-phased children (14M vs 2P). Because the window, threshold and length class were defined on this cohort, these p-values do not account for that selection.
+
+2. Evidence against regional multi-indel confounding (no gnomAD input):
+   Icelandic maternal share is flat across the 5' 60% of genes (18-22%), rises to 64.3% in the 3' quintile and 71.4% within +/-10 kb of convergent 3' ends (20M vs 8P, p = 1.89e-4 vs >10 kb). SNVs, 1-4-bp deletions, 2-bp duplications and non-duplication insertions show no comparable maternal shift at the same loci.
+
+3. Independent replication of hotspot localization outside Iceland:
+   Across 1,181 non-Icelandic 3-4-bp duplications in denovo-db v1.8 (deduplicated SSC, MSSNG, 1000 Genomes), enrichment within +/-10 kb of convergent 3' ends relative to de novo SNVs from the same cohort is 3.28x pooled (two-sided Fisher p = 4.1e-16) and replicates in each cohort (SSC 2.58x, MSSNG 2.67x, 1000G 4.10x; all p <= 2e-4). Duplications exceed same-cohort 3-4-bp deletions (p = 6.5e-5); non-duplication insertions are not enriched. gnomAD hotspot enrichment against an empirical same-cohort SNV background: SSC An 2018 7.2% of duplications vs 0.40% of same-cohort de novo SNVs in >=10/kb windows (OR 19.3, two-sided Fisher p=2.3e-8); 1000G non-IG 6.6% vs 1.40% (OR 5.0, p=5.5e-4); Iceland 8.4% vs 0.60% (OR 15.3, p=8.2e-12). 14 cross-continent collisions (<=5 kb) include a triple collision at MFSD4B/REV3L.
+
+4. 1000 Genomes 30x CRAM raw-read audit (not Icelandic BAMs):
+   64 trios: 10/10 convergent-3'-end and 11/13 non-immunoglobulin >=10/kb hotspot calls validate as germline DNMs; 3 calls in IGK/IGH are lymphoblastoid-line somatic artifacts that should be masked in LCL cohorts.
+
+5. Oocyte transcription vs gene length (partly resolved, not replicated):
+   After matching on gene length, oocyte expression (GSE107746) of convergent pairs is associated with duplication hits in Iceland (Mantel-Haenszel OR = 3.10, p = 0.0014) but not significantly in non-Icelandic cohorts (OR = 1.50, p = 0.21). A length x oocyte interaction appears only with a discretized design (LRT p = 0.037 Iceland, 0.021 non-Iceland), not with continuous predictors (p = 0.25, 0.54). Oocyte expression is the strongest of 55 expression profiles under that design, but many GTEx tissues are also predictive, and Icelandic 3-4-bp deletions show a weaker association (OR = 1.42, p = 0.012). The gene-length confound is therefore only partly resolved, and oocyte specificity is not established.
+
+6. Maternal bias outside Iceland: first independent support, not yet decisive.
+   Short reads phased only 2/11 1000 Genomes hotspot DNMs (both maternal, p = 0.09). Using public haplotype-resolved long-read assemblies (HPRC release-2 trio assemblies; HGSVC3 assemblies + parental SNPs), 3 more hotspot DNMs phase maternal (HG02015 chr13 g=29; HG02135 TMA16/MARCHF1 g=20, 988 bp from a maternal Icelandic call; HG02514 chr10 g=18), NA19983 is confirmed maternal, and HG01114 (chr19 g=14) is paternal. Background 3-4-bp duplications phased the same way in the same cohort are 10/31 (32%) maternal. Overall 5/6 hotspot DNMs are maternal (83%) vs 32% background (two-sided Fisher p = 0.031; binomial p = 0.011 vs a 30% null). The >=10/kb threshold came from the conjecture and samples were chosen only by long-read availability, so this is a pre-specified test, but n = 6 in one lymphoblastoid-line cohort. Utah CEPH (2 hotspots, unphased) and CEPH 1463 (0 hotspots) add nothing. About 10+ phased non-Icelandic hotspots (e.g., from upcoming HPRC/HGSVC releases of 1000 Genomes trio children) would make it decisive; the method is in script 19.
+
+All scripts (01-19c), tables S1-S4 and the manuscript are available at [INSERT LINK].

@@ -1,0 +1,16 @@
+=== Convergent 3'-end (+/-10 kb) enrichment vs SAME-COHORT de novo SNVs (two-sided Fisher) ===
+  SSC dedup (An 2018 + Turner 2017)  dup_unrepeated  dup  23/ 413 ( 5.6%) | same-cohort SNV 6138/283943 (2.16%) -> 2.58x, OR=2.67, p=4.76e-05 | vs del34 122/3905 (3.12%) p=0.0138
+  SSC dedup (An 2018 + Turner 2017)  non_dup         dup   3/ 191 ( 1.6%) | same-cohort SNV 6138/283943 (2.16%) -> 0.73x, OR=0.72, p=0.803 | vs del34 122/3905 (3.12%) p=0.284
+  SSC An 2018 only                   dup_unrepeated  dup  23/ 334 ( 6.9%) | same-cohort SNV 5101/232619 (2.19%) -> 3.14x, OR=3.30, p=2.01e-06 | vs del34 110/3521 (3.12%) p=0.00133
+  SSC An 2018 only                   non_dup         dup   2/ 128 ( 1.6%) | same-cohort SNV 5101/232619 (2.19%) -> 0.71x, OR=0.71, p=1 | vs del34 110/3521 (3.12%) p=0.437
+  MSSNG Yuen 2017                    dup_unrepeated  dup  32/ 565 ( 5.7%) | same-cohort SNV 2231/105176 (2.12%) -> 2.67x, OR=2.77, p=9.34e-07 | vs del34 39/1030 (3.79%) p=0.0983
+  MSSNG Yuen 2017                    non_dup         dup  16/ 584 ( 2.7%) | same-cohort SNV 2231/105176 (2.12%) -> 1.29x, OR=1.30, p=0.31 | vs del34 39/1030 (3.79%) p=0.318
+  1000G Ng 2022                      dup_unrepeated  dup  10/ 205 ( 4.9%) | same-cohort SNV 4439/373436 (1.19%) -> 4.10x, OR=4.26, p=0.000201 | vs del34 60/2226 (2.70%) p=0.0803
+  1000G Ng 2022                      non_dup         dup   3/ 255 ( 1.2%) | same-cohort SNV 4439/373436 (1.19%) -> 0.99x, OR=0.99, p=1 | vs del34 60/2226 (2.70%) p=0.204
+  Pooled non-Icelandic               dup_unrepeated  dup  65/1181 ( 5.5%) | same-cohort SNV 12805/762320 (1.68%) -> 3.28x, OR=3.41, p=4.11e-16 | vs del34 221/7159 (3.09%) p=6.54e-05
+  Pooled non-Icelandic               non_dup         dup  22/1030 ( 2.1%) | same-cohort SNV 12805/762320 (1.68%) -> 1.27x, OR=1.28, p=0.272 | vs del34 221/7159 (3.09%) p=0.0954
+
+=== Non-Icelandic intra-gene 3' quintile (80-100%), two-sided ===
+  dup_unrepeated 171/603 (28.4%) | vs 20% uniform binomial p=9.15e-07
+  vs non_dup 90/471 (19.1%) Fisher p=0.000442
+  vs same-cohort SNVs (n=40000 subsample) 3254/16142 (20.2%) Fisher p=2.62e-06
