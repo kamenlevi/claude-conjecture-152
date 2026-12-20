@@ -364,3 +364,13 @@
 [2026-12-20 12:12:55] [f3] progress: 160,000 reads, ~9.4 GB into file, 13 reads/s, spanning 0, flank-only 0
 [2026-12-20 12:14:04] [f2] progress: 140,000 reads, ~8.6 GB into file, 12 reads/s, spanning 0, flank-only 0
 [2026-12-20 12:14:17] [f1] progress: 160,000 reads, ~9.8 GB into file, 12 reads/s, spanning 0, flank-only 0
+[2026-12-20 12:32:01] [f0] progress: 180,000 reads, ~10.4 GB into file, 13 reads/s, spanning 1, flank-only 0
+[2026-12-20 12:39:02] [f3] progress: 180,000 reads, ~10.6 GB into file, 13 reads/s, spanning 0, flank-only 0
+[2026-12-20 12:41:33] [f2] progress: 160,000 reads, ~9.8 GB into file, 12 reads/s, spanning 0, flank-only 0
+[2026-12-20 12:41:54] [f1] progress: 180,000 reads, ~11.1 GB into file, 12 reads/s, spanning 0, flank-only 0
+[2026-12-20 12:57:58] [f0] progress: 200,000 reads, ~11.6 GB into file, 13 reads/s, spanning 1, flank-only 0
+[2026-12-20 13:05:58] [f3] progress: 200,000 reads, ~11.7 GB into file, 13 reads/s, spanning 0, flank-only 0
+[2026-12-20 13:09:28] [f1] progress: 200,000 reads, ~12.3 GB into file, 12 reads/s, spanning 0, flank-only 0
+[2026-12-20 13:09:30] [f2] progress: 180,000 reads, ~11.0 GB into file, 12 reads/s, spanning 0, flank-only 0
+[2026-12-20 13:24:32] [f0] progress: 220,000 reads, ~12.8 GB into file, 13 reads/s, spanning 1, flank-only 0
+[2026-12-20 13:32:16] [f3] progress: 220,000 reads, ~12.9 GB into file, 13 reads/s, spanning 0, flank-only 0

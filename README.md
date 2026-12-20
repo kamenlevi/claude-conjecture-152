@@ -14,7 +14,7 @@
 | The maternal shift is specific to 3–4-bp duplications | No shift for SNVs, 1–4-bp deletions, 2-bp duplications or other insertions at the same loci | **Supported** |
 | Duplications concentrate in gnomAD hotspots outside Iceland | vs ~1,000 measured same-cohort de novo SNVs per cohort: SSC OR 12.8 (p = 2.5e-10), 1000 Genomes OR 23.3 (p = 1.8e-8) | **Replicated** |
 | Duplications concentrate at convergent gene 3′ ends | 3.3× vs same-cohort SNVs (p = 4e-16), in each of SSC, MSSNG and 1000 Genomes; exceeds deletions; also seen in gnomAD | **Replicated** |
-| Hotspot duplications are maternal outside Iceland | 6/7 maternal vs 11/36 background (OR 13.6, p = 0.011), from HPRC/HGSVC3 assemblies of 1000 Genomes trios + the Noyes 2026 long-read SSC callset; 1000 Genomes alone (pre-specified) 5/6 vs 10/31, p = 0.031; HG01887 in progress | **Supported, small n** |
+| Hotspot duplications are maternal outside Iceland | 6/7 maternal vs 13/42 background (OR 13.4, p = 0.010), from HPRC/HGSVC3 assemblies of 1000 Genomes trios + the Noyes 2026 long-read SSC callset, with phased CEPH pedigree calls added to the background; 1000 Genomes alone (pre-specified) 5/6 vs 10/31, p = 0.031; HG01887 in progress | **Supported, small n** |
 | Oocyte transcription explains the convergent-end pattern | Length-matched effect in Iceland (MH OR 3.1, p = 0.0014) but not outside (1.5, p = 0.21); somatic tissues also predictive | **Not established** |
 | X-chromosome (Miyata) test | X:A ratio of rare insertions 0.99 (0.74–1.31), same as deletions | **Uninformative** |
 

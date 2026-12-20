@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Fix 4c: combine long-read assembly phasing (19: HPRC trio assemblies, 19b: HGSVC3 dipcall + parental
-SNPs), the one short-read-only phased hotspot (HG00691, Table S1), HG01887 (21, when finished) and the
-Noyes 2026 long-read SSC callset (25) into one non-Icelandic parent-of-origin table, and test hotspot vs
+SNPs), the one short-read-only phased hotspot (HG00691, Table S1), HG01887 (21, when finished), the
+Noyes 2026 long-read SSC callset (25) and the phased Utah CEPH / CEPH 1463 pedigree calls (Table S4) into one non-Icelandic parent-of-origin table, and test hotspot vs
 background maternal share (primary: all phased calls; sensitivity: 1000 Genomes only).
 
 Background rate is measured in the SAME cohort (1000 Genomes) with the SAME method (HPRC trio
@@ -40,9 +40,19 @@ d = pd.DataFrame(dict(sample=n25["sample"], chrom=n25.chrom38, pos=n25.pos38.ast
                       group=[f"{c} (g={int(g)})" for c, g in zip(n25.density_class, n25.n_ins34_non_self)],
                       assembly_origin=n25.inheritance.map({"maternal": "mother", "paternal": "father"}),
                       method="Noyes 2026 long-read callset (HiFi + ONT; phased by the authors)"))
+# Utah CEPH (Sasani 2019) and CEPH 1463 (Porubsky 2025) pedigree duplications phased by the authors (Table S4).
+# CEPH 1463 is one of the Utah families, so calls shared by both datasets are counted once (phased call kept).
+s4 = pd.read_csv(f"{BASE}/tables/TableS4_Sasani_Porubsky_pedigrees.tsv", sep="\t")
+s4 = s4[s4.parent_of_origin.isin(["maternal", "paternal"])].drop_duplicates(["Chr38", "pos38", "alt"])
+cls = lambda g: "hotspot_ge10" if g >= 10 else ("moderate_5to9" if g >= 5 else "background_0to4")
+e = pd.DataFrame(dict(sample=s4["sample"], chrom=s4.Chr38, pos=s4.pos38.astype(int), ref=s4.ref, alt=s4.alt,
+                      group=[f"{cls(g)} (g={int(g)})" for g in s4.n_ins34_non_self],
+                      assembly_origin=s4.parent_of_origin.map({"maternal": "mother", "paternal": "father"}),
+                      method="Pedigree transmission (Sasani 2019 / Porubsky 2025; phased by the authors)"))
 cols = ["sample", "chrom", "pos", "ref", "alt", "group", "assembly_origin", "method"]
-t = pd.concat([a[cols], b[cols], c[cols], d[cols]], ignore_index=True)
-t["cohort"] = ["SSC (Noyes 2026, long-read)" if m.startswith("Noyes") else "1000 Genomes" for m in t["method"]]
+t = pd.concat([a[cols], b[cols], c[cols], d[cols], e[cols]], ignore_index=True)
+t["cohort"] = ["SSC (Noyes 2026, long-read)" if m.startswith("Noyes") else
+               ("Utah CEPH pedigrees" if m.startswith("Pedigree") else "1000 Genomes") for m in t["method"]]
 t = t.rename(columns={"assembly_origin": "parent_of_origin"})
 t["density_class"] = t["group"].str.split(" ").str[0]
 t = t.drop_duplicates(["chrom", "pos", "alt"], keep="last")  # NA19983 appears once (HGSVC3 supersedes nothing)
@@ -51,7 +61,7 @@ t.to_csv(f"{BASE}/tables/TableS5_longread_parent_of_origin.tsv", sep="\t", index
 
 ph = t[t["parent_of_origin"].isin(["mother", "father"])]
 tab = ph.groupby("density_class")["parent_of_origin"].value_counts().unstack(fill_value=0)
-print("Phased non-Icelandic de novo 3-4 bp duplications (1000 Genomes + Noyes 2026):\n", tab, "\n")
+print("Phased non-Icelandic de novo 3-4 bp duplications (1000 Genomes + Noyes 2026 + Utah pedigrees):\n", tab, "\n")
 print(ph.groupby(["cohort", "density_class"])["parent_of_origin"].value_counts().unstack(fill_value=0), "\n")
 print("Not resolvable (insertion absent from assembly):",
       int((t["parent_of_origin"] == "insertion absent from assembly").sum()))
