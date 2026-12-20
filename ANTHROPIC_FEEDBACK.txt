@@ -4,7 +4,7 @@
 Subject: Independent test of Conjecture #152: genomic pattern replicates; maternal bias supported outside Iceland with public long-read data
 
 Kamen Petrov Levi (independent researcher) · ORCID 0009-0003-1626-5919 · kamenlevi@gmail.com
-Preprint: [bioRxiv DOI]   Code and tables: https://github.com/kamenlevi/claude-conjecture-152 / [Zenodo DOI]
+Preprint: [bioRxiv DOI]   Code and tables: https://github.com/kamenlevi/claude-conjecture-152 / https://doi.org/10.5281/zenodo.25447358
 
 I tested Conjecture #152 and its four listed limitations with public data only.
 

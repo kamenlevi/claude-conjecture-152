@@ -1,5 +1,7 @@
 # Testing Claude Conjecture #152: de novo 3–4-bp tandem duplications at human indel hotspots
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25447358.svg)](https://doi.org/10.5281/zenodo.25447358)
+
 **Author:** Kamen Petrov Levi (independent researcher) · kamenlevi@gmail.com · ORCID [0009-0003-1626-5919](https://orcid.org/0009-0003-1626-5919)
 **Conjecture:** [Claude Conjectures #152](https://conjectures.claude.com/genome-gazing/152), *"De novo 3–4-bp duplications in human genomic hotspots may be predominantly maternal, unlike most germline mutations"*
 **Paper:** [`manuscript/manuscript.pdf`](manuscript/manuscript.pdf) (source: `manuscript/manuscript.tex`)
@@ -72,5 +74,5 @@ The first version of this project (commits up to `720b838`) was written with Goo
 
 ## Licence, citation and AI disclosure
 
-Code: MIT. Text, figures and tables: CC BY 4.0. Cite the paper (bioRxiv DOI to be added) or this repository (see `CITATION.cff`).
+Code: MIT. Text, figures and tables: CC BY 4.0. Cite the paper (bioRxiv DOI to be added) or this repository: Levi KP (2026), Zenodo, doi:[10.5281/zenodo.25447358](https://doi.org/10.5281/zenodo.25447358) (see `CITATION.cff`).
 Two AI systems were used under the author's direction; the author checked the work and takes responsibility for it. Google Antigravity (Gemini) wrote the original pipeline, the second background draw and the chrX scan. Anthropic Claude (Claude Code) audited and corrected the pipeline, wrote the long-read phasing, pooled-background, chrX-summary and figure scripts, and drafted the unified paper.

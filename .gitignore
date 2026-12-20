@@ -20,3 +20,4 @@ audit/results/*.pids
 audit/results/*.stdout
 !audit/results/*.log
 CLAUDE_REVIEW_PROMPT.md
+SUBMISSION_CHECKLIST.md

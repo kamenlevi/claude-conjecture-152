@@ -7,6 +7,7 @@ authors:
     affiliation: Independent researcher
     orcid: "https://orcid.org/0009-0003-1626-5919"
 version: 1.0.0
+doi: 10.5281/zenodo.25447358
 date-released: 2026-12-20
 license: MIT
 repository-code: "https://github.com/kamenlevi/claude-conjecture-152"
